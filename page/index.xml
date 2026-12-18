@@ -2,25 +2,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Pages on 王行川的抽象人生</title>
-        <link>https://www.heisenw.com/page/</link>
+        <link>https://heisenw.com/page/</link>
         <description>Recent content in Pages on 王行川的抽象人生</description>
         <generator>Hugo -- gohugo.io</generator>
-        <language>en-us</language>
+        <language>zh-cn</language>
         <copyright>Heisen</copyright>
-        <lastBuildDate>Tue, 28 May 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://www.heisenw.com/page/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Tue, 28 May 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://heisenw.com/page/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>归档</title>
-        <link>https://www.heisenw.com/archives/</link>
+        <link>https://heisenw.com/archives/</link>
         <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
         
-        <guid>https://www.heisenw.com/archives/</guid>
+        <guid>https://heisenw.com/archives/</guid>
         <description></description>
         </item>
         <item>
         <title>关于</title>
-        <link>https://www.heisenw.com/%E5%85%B3%E4%BA%8E/</link>
+        <link>https://heisenw.com/%E5%85%B3%E4%BA%8E/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>https://www.heisenw.com/%E5%85%B3%E4%BA%8E/</guid>
+        <guid>https://heisenw.com/%E5%85%B3%E4%BA%8E/</guid>
         <description>&lt;p&gt;我叫王行川，笔名qj清寂/清寂，一名海军中学7年级学生
 喜欢写小说，打音游，下象棋
 在play.xiangqi中能搜到我，我叫“qj11只下快棋”
@@ -38,18 +38,18 @@
         </item>
         <item>
         <title>链接</title>
-        <link>https://www.heisenw.com/%E9%93%BE%E6%8E%A5/</link>
+        <link>https://heisenw.com/%E9%93%BE%E6%8E%A5/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>https://www.heisenw.com/%E9%93%BE%E6%8E%A5/</guid>
+        <guid>https://heisenw.com/%E9%93%BE%E6%8E%A5/</guid>
         <description></description>
         </item>
         <item>
         <title>搜索</title>
-        <link>https://www.heisenw.com/search/</link>
+        <link>https://heisenw.com/search/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>https://www.heisenw.com/search/</guid>
+        <guid>https://heisenw.com/search/</guid>
         <description></description>
         </item>
         

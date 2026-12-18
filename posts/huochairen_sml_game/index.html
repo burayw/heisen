@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en-us" dir="ltr">
+<html lang="zh-cn" dir="ltr">
     <head><meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="一个使用C++写的火柴人战斗小游戏，但是，我还没学习前端，只能用运行框运行，用文字来反映前端。。。">
 <title>火柴人小游戏</title>
 
-<link rel='canonical' href='https://www.heisenw.com/posts/huochairen_sml_game/'>
+<link rel='canonical' href='https://heisenw.com/posts/huochairen_sml_game/'>
 
 <link rel="stylesheet" href="/scss/style.min.b0e76e98cdd4f7082d1fc36f7af7e0843a81201db2197c03ca426751dc923735.css">
 <meta property='og:title' content="火柴人小游戏">
 <meta property='og:description' content="一个使用C++写的火柴人战斗小游戏，但是，我还没学习前端，只能用运行框运行，用文字来反映前端。。。">
-<meta property='og:url' content='https://www.heisenw.com/posts/huochairen_sml_game/'>
+<meta property='og:url' content='https://heisenw.com/posts/huochairen_sml_game/'>
 <meta property='og:site_name' content='王行川的抽象人生'>
 <meta property='og:type' content='article'><meta property='article:section' content='Posts' /><meta property='article:tag' content='火柴人' /><meta property='article:tag' content='C&#43;&#43;' /><meta property='article:published_time' content='2025-12-25T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2025-12-25T00:00:00&#43;00:00'/><meta property='og:image' content='https://img.heisenw.com/blog/img/0c1e65ea-f050-4fbd-a1f8-450649b3cd6d.webp' />
 <meta name="twitter:title" content="火柴人小游戏">
@@ -84,7 +84,7 @@
                     
                     
                         
-                        <img src="/img/avatar_hu_c502b48d0157f2a.png" width="300"
+                        <img src="/img/avatar_hu_6ce8567a4327ace8.png" width="300"
                             height="300" class="site-logo" loading="lazy" alt="Avatar">
                     
                 
@@ -1582,7 +1582,7 @@
 <td class="lntd">
 <pre tabindex="0" class="chroma"><code class="language-cpp" data-lang="cpp"><span class="line"><span class="cl"><span class="cp">#include&lt;bits/stdc++.h&gt;
 </span></span></span><span class="line"><span class="cl"><span class="cp">#include&lt;windows.h&gt;
-</span></span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="k">namespace</span> <span class="n">std</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="cp"></span><span class="k">using</span> <span class="k">namespace</span> <span class="n">std</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">()</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">    <span class="nl">start</span><span class="p">:</span>
@@ -1593,15 +1593,15 @@
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">gold</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">bool</span> <span class="n">hasShield</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">bool</span> <span class="n">hasVampire</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>  <span class="c1">// 新增：是否有吸血技能
-</span></span></span><span class="line"><span class="cl">    <span class="kt">bool</span> <span class="n">hasBerserk</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>  <span class="c1">// 新增：是否有狂暴技能
-</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">poisonRounds</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="c1">// 新增：中毒回合数
-</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">doubleDamageRounds</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="c1">// 新增：双倍伤害回合数
-</span></span></span><span class="line"><span class="cl">
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">bool</span> <span class="n">hasBerserk</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>  <span class="c1">// 新增：是否有狂暴技能
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="n">poisonRounds</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>     <span class="c1">// 新增：中毒回合数
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="n">doubleDamageRounds</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="c1">// 新增：双倍伤害回合数
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
 </span></span><span class="line"><span class="cl">    <span class="nl">choose</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">// 检查状态效果
-</span></span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="p">(</span><span class="n">poisonRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">if</span> <span class="p">(</span><span class="n">poisonRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="kt">int</span> <span class="n">poisonDamage</span> <span class="o">=</span> <span class="n">blood</span> <span class="o">/</span> <span class="mi">20</span><span class="p">;</span>  <span class="c1">// 每回合损失5%血量
-</span></span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;【中毒效果】你损失了&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">poisonDamage</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;点血量！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;【中毒效果】你损失了&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">poisonDamage</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;点血量！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">blood</span> <span class="o">-=</span> <span class="n">poisonDamage</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">poisonRounds</span><span class="o">--</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">Sleep</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span>
@@ -1633,7 +1633,7 @@
 </span></span><span class="line"><span class="cl">        <span class="n">Sleep</span><span class="p">(</span><span class="mi">2000</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">        <span class="n">tim</span><span class="o">++</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="p">(</span><span class="n">tim</span> <span class="o">&lt;=</span> <span class="mi">15</span><span class="p">)</span> <span class="p">{</span>  <span class="c1">// 增加到15次选择
-</span></span></span><span class="line"><span class="cl">            <span class="k">goto</span> <span class="n">choose</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="k">goto</span> <span class="n">choose</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="p">}</span>
 </span></span><span class="line"><span class="cl">    <span class="p">}</span> <span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="n">choose</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;=========被陨石砸到！-8000滴血=========&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -1691,7 +1691,7 @@
 </span></span><span class="line"><span class="cl">                    <span class="k">break</span><span class="p">;</span> 
 </span></span><span class="line"><span class="cl">                <span class="p">}</span>
 </span></span><span class="line"><span class="cl">                <span class="c1">// 计算伤害（考虑双倍伤害）
-</span></span></span><span class="line"><span class="cl">                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">doubleDamageRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">currentHurt</span> <span class="o">*=</span> <span class="mi">2</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;双倍伤害生效！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -1701,7 +1701,7 @@
 </span></span><span class="line"><span class="cl">                <span class="n">dblood</span> <span class="o">-=</span> <span class="n">currentHurt</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// 吸血效果
-</span></span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">hasVampire</span><span class="p">)</span> <span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="k">if</span> <span class="p">(</span><span class="n">hasVampire</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                    <span class="kt">int</span> <span class="n">heal</span> <span class="o">=</span> <span class="n">currentHurt</span> <span class="o">/</span> <span class="mi">10</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">blood</span> <span class="o">+=</span> <span class="n">heal</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;吸血效果：恢复&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">heal</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;点血量！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -1899,7 +1899,7 @@
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;</span><span class="se">\n</span><span class="s">===第&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">round</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;回合===&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// 玩家攻击
-</span></span></span><span class="line"><span class="cl">                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">101</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">101</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">doubleDamageRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">currentHurt</span> <span class="o">*=</span> <span class="mi">2</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;双倍伤害生效！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -1908,7 +1908,7 @@
 </span></span><span class="line"><span class="cl">                <span class="n">bossBlood</span> <span class="o">-=</span> <span class="n">currentHurt</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// 吸血效果
-</span></span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">hasVampire</span><span class="p">)</span> <span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="k">if</span> <span class="p">(</span><span class="n">hasVampire</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                    <span class="kt">int</span> <span class="n">heal</span> <span class="o">=</span> <span class="n">currentHurt</span> <span class="o">/</span> <span class="mi">10</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">blood</span> <span class="o">+=</span> <span class="n">heal</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;吸血效果：恢复&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">heal</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;点血量！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -1924,7 +1924,7 @@
 </span></span><span class="line"><span class="cl">                <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// BOSS攻击
-</span></span></span><span class="line"><span class="cl">                <span class="kt">int</span> <span class="n">actualBossHurt</span> <span class="o">=</span> <span class="n">bossHurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">201</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="kt">int</span> <span class="n">actualBossHurt</span> <span class="o">=</span> <span class="n">bossHurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">201</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">hasShield</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;护盾激活！抵挡了此次攻击！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">hasShield</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>
@@ -1959,7 +1959,7 @@
 </span></span><span class="line"><span class="cl">        <span class="p">}</span>
 </span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span><span class="line"><span class="cl">    <span class="c1">// ... 省略中间的事件10-15（保持原有）...
-</span></span></span><span class="line"><span class="cl">    <span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="n">choose</span> <span class="o">==</span> <span class="mi">16</span><span class="p">)</span> <span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="n">choose</span> <span class="o">==</span> <span class="mi">16</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;=========竞技场挑战=========&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;欢迎来到竞技场！选择你的对手：&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;1. 新手战士（奖励较少，风险低）&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -2006,7 +2006,7 @@
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;</span><span class="se">\n</span><span class="s">===第&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">round</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;回合===&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// 玩家攻击
-</span></span></span><span class="line"><span class="cl">                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">51</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">51</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">doubleDamageRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">currentHurt</span> <span class="o">*=</span> <span class="mi">2</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;双倍伤害生效！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -2030,7 +2030,7 @@
 </span></span><span class="line"><span class="cl">                <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// 对手攻击
-</span></span></span><span class="line"><span class="cl">                <span class="kt">int</span> <span class="n">finalDamage</span> <span class="o">=</span> <span class="n">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">opponentDamage</span> <span class="o">-</span> <span class="n">pretect</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="kt">int</span> <span class="n">finalDamage</span> <span class="o">=</span> <span class="n">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">opponentDamage</span> <span class="o">-</span> <span class="n">pretect</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="n">opponentName</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;对你造成了&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">finalDamage</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;点伤害！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="n">blood</span> <span class="o">-=</span> <span class="n">finalDamage</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
@@ -2132,11 +2132,11 @@
 </span></span><span class="line"><span class="cl">        <span class="n">cin</span> <span class="o">&gt;&gt;</span> <span class="n">judgei</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">        <span class="k">static</span> <span class="kt">bool</span> <span class="n">hasFireball</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>    <span class="c1">// 火球术
-</span></span></span><span class="line"><span class="cl">        <span class="k">static</span> <span class="kt">bool</span> <span class="n">hasHealing</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>     <span class="c1">// 治疗术
-</span></span></span><span class="line"><span class="cl">        <span class="k">static</span> <span class="kt">int</span> <span class="n">healingRounds</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>       <span class="c1">// 治疗剩余回合
-</span></span></span><span class="line"><span class="cl">        <span class="k">static</span> <span class="kt">bool</span> <span class="n">hasMagicShield</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span> <span class="c1">// 魔法护盾
-</span></span></span><span class="line"><span class="cl">        <span class="k">static</span> <span class="kt">bool</span> <span class="n">hasPoisonMagic</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span> <span class="c1">// 毒素术
-</span></span></span><span class="line"><span class="cl">
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="k">static</span> <span class="kt">bool</span> <span class="n">hasHealing</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>     <span class="c1">// 治疗术
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="k">static</span> <span class="kt">int</span> <span class="n">healingRounds</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>       <span class="c1">// 治疗剩余回合
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="k">static</span> <span class="kt">bool</span> <span class="n">hasMagicShield</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span> <span class="c1">// 魔法护盾
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="k">static</span> <span class="kt">bool</span> <span class="n">hasPoisonMagic</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span> <span class="c1">// 毒素术
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>
 </span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="p">(</span><span class="n">judgei</span> <span class="o">==</span> <span class="mi">1</span> <span class="o">&amp;&amp;</span> <span class="n">gold</span> <span class="o">&gt;=</span> <span class="mi">1000</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="n">gold</span> <span class="o">-=</span> <span class="mi">1000</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">hasFireball</span> <span class="o">=</span> <span class="nb">true</span><span class="p">;</span>
@@ -2160,7 +2160,7 @@
 </span></span><span class="line"><span class="cl">        <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">        <span class="c1">// 治疗术效果
-</span></span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="p">(</span><span class="n">healingRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="k">if</span> <span class="p">(</span><span class="n">healingRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;治疗术生效：恢复200血量！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">blood</span> <span class="o">+=</span> <span class="mi">200</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">healingRounds</span><span class="o">--</span><span class="p">;</span>
@@ -2297,14 +2297,14 @@
 </span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;你回到了游戏开始的时候...&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">Sleep</span><span class="p">(</span><span class="mi">1500</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">            <span class="c1">// 保留部分属性，重置其他
-</span></span></span><span class="line"><span class="cl">            <span class="kt">int</span> <span class="n">oldHurt</span> <span class="o">=</span> <span class="n">hurt</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="kt">int</span> <span class="n">oldHurt</span> <span class="o">=</span> <span class="n">hurt</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="kt">int</span> <span class="n">oldGold</span> <span class="o">=</span> <span class="n">gold</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">blood</span> <span class="o">=</span> <span class="mi">10000</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">tim</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">hurt</span> <span class="o">=</span> <span class="n">oldHurt</span> <span class="o">/</span> <span class="mi">2</span><span class="p">;</span>  <span class="c1">// 保留一半攻击力
-</span></span></span><span class="line"><span class="cl">            <span class="n">gold</span> <span class="o">=</span> <span class="n">oldGold</span> <span class="o">/</span> <span class="mi">2</span><span class="p">;</span>  <span class="c1">// 保留一半金币
-</span></span></span><span class="line"><span class="cl">            <span class="n">judgeb</span> <span class="o">=</span> <span class="nb">true</span><span class="p">;</span>       <span class="c1">// 保留攻击能力
-</span></span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;保留了部分能力重新开始！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">gold</span> <span class="o">=</span> <span class="n">oldGold</span> <span class="o">/</span> <span class="mi">2</span><span class="p">;</span>  <span class="c1">// 保留一半金币
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">judgeb</span> <span class="o">=</span> <span class="nb">true</span><span class="p">;</span>       <span class="c1">// 保留攻击能力
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;保留了部分能力重新开始！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="p">}</span> <span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="n">judgei</span> <span class="o">==</span> <span class="mi">2</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;你跳跃到了未来...&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">Sleep</span><span class="p">(</span><span class="mi">1500</span><span class="p">);</span>
@@ -2342,7 +2342,7 @@
 </span></span><span class="line"><span class="cl">            <span class="kt">int</span> <span class="n">wins</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">3</span><span class="p">;</span> <span class="n">i</span><span class="o">++</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">3</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>  <span class="c1">// 1/3概率赢
-</span></span></span><span class="line"><span class="cl">                    <span class="n">wins</span><span class="o">++</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                    <span class="n">wins</span><span class="o">++</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="p">}</span>
 </span></span><span class="line"><span class="cl">            <span class="p">}</span>
 </span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="p">(</span><span class="n">wins</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">)</span> <span class="p">{</span>
@@ -2425,7 +2425,7 @@
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;</span><span class="se">\n</span><span class="s">===第&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">round</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;回合===&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// 玩家攻击
-</span></span></span><span class="line"><span class="cl">                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">201</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="kt">int</span> <span class="n">currentHurt</span> <span class="o">=</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">201</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="k">if</span> <span class="p">(</span><span class="n">doubleDamageRounds</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">currentHurt</span> <span class="o">*=</span> <span class="mi">2</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;双倍伤害生效！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -2459,7 +2459,7 @@
 </span></span><span class="line"><span class="cl">                <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">                <span class="c1">// 守护者攻击
-</span></span></span><span class="line"><span class="cl">                <span class="kt">int</span> <span class="n">finalDamage</span> <span class="o">=</span> <span class="n">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">guardianDamage</span> <span class="o">-</span> <span class="n">pretect</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="kt">int</span> <span class="n">finalDamage</span> <span class="o">=</span> <span class="n">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">guardianDamage</span> <span class="o">-</span> <span class="n">pretect</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;守护者对你造成了&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">finalDamage</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;点伤害！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="n">blood</span> <span class="o">-=</span> <span class="n">finalDamage</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
@@ -2557,7 +2557,7 @@
 </span></span><span class="line"><span class="cl">                    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;提示：选择绿色门！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">chosenDoor</span> <span class="o">=</span> <span class="mi">3</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                    <span class="n">mazeResult</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>  <span class="c1">// 提高成功率
-</span></span></span><span class="line"><span class="cl">                <span class="p">}</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="p">}</span>
 </span></span><span class="line"><span class="cl">            <span class="p">}</span>
 </span></span><span class="line"><span class="cl">        <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
@@ -2641,7 +2641,7 @@
 </span></span><span class="line"><span class="cl">            <span class="p">}</span> <span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="n">risk</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;遭遇遗迹守卫！战斗！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="c1">// 简化战斗
-</span></span></span><span class="line"><span class="cl">                <span class="n">blood</span> <span class="o">-=</span> <span class="mi">1200</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>                <span class="n">blood</span> <span class="o">-=</span> <span class="mi">1200</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="n">gold</span> <span class="o">+=</span> <span class="mi">800</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="n">hurt</span> <span class="o">+=</span> <span class="mi">300</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;战胜守卫，获得奖励！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
@@ -2681,15 +2681,15 @@
 </span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="p">(</span><span class="n">judgei</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;你选择了战士之路！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">hurt</span> <span class="o">=</span> <span class="n">hurt</span> <span class="o">*</span> <span class="mi">2</span><span class="p">;</span>      <span class="c1">// 攻击翻倍
-</span></span></span><span class="line"><span class="cl">            <span class="n">pretect</span> <span class="o">=</span> <span class="n">pretect</span> <span class="o">*</span> <span class="mi">2</span><span class="p">;</span> <span class="c1">// 防御翻倍
-</span></span></span><span class="line"><span class="cl">            <span class="n">gold</span> <span class="o">+=</span> <span class="mi">2000</span><span class="p">;</span>         <span class="c1">// 获得金币
-</span></span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;攻击力和防御力翻倍！获得2000金币！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">pretect</span> <span class="o">=</span> <span class="n">pretect</span> <span class="o">*</span> <span class="mi">2</span><span class="p">;</span> <span class="c1">// 防御翻倍
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">gold</span> <span class="o">+=</span> <span class="mi">2000</span><span class="p">;</span>         <span class="c1">// 获得金币
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;攻击力和防御力翻倍！获得2000金币！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="p">}</span> <span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="n">judgei</span> <span class="o">==</span> <span class="mi">2</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;你选择了法师之路！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">blood</span> <span class="o">=</span> <span class="n">blood</span> <span class="o">*</span> <span class="mi">2</span><span class="p">;</span>    <span class="c1">// 血量翻倍
-</span></span></span><span class="line"><span class="cl">            <span class="n">gold</span> <span class="o">+=</span> <span class="mi">3000</span><span class="p">;</span>         <span class="c1">// 更多金币
-</span></span></span><span class="line"><span class="cl">            <span class="n">hasShield</span> <span class="o">=</span> <span class="nb">true</span><span class="p">;</span>     <span class="c1">// 获得护盾
-</span></span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;血量翻倍！获得3000金币和魔法护盾！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">gold</span> <span class="o">+=</span> <span class="mi">3000</span><span class="p">;</span>         <span class="c1">// 更多金币
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">hasShield</span> <span class="o">=</span> <span class="nb">true</span><span class="p">;</span>     <span class="c1">// 获得护盾
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;血量翻倍！获得3000金币和魔法护盾！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="p">}</span> <span class="k">else</span> <span class="k">if</span> <span class="p">(</span><span class="n">judgei</span> <span class="o">==</span> <span class="mi">3</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;你选择了平衡之路！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">            <span class="n">blood</span> <span class="o">+=</span> <span class="mi">3000</span><span class="p">;</span>
@@ -2709,7 +2709,7 @@
 </span></span><span class="line"><span class="cl">        <span class="n">Sleep</span><span class="p">(</span><span class="mi">1500</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">        <span class="c1">// 计算综合评分
-</span></span></span><span class="line"><span class="cl">        <span class="kt">int</span> <span class="n">totalScore</span> <span class="o">=</span> <span class="n">blood</span> <span class="o">/</span> <span class="mi">100</span> <span class="o">+</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">pretect</span> <span class="o">+</span> <span class="n">gold</span> <span class="o">/</span> <span class="mi">10</span> <span class="o">+</span> <span class="n">tim</span> <span class="o">*</span> <span class="mi">100</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="kt">int</span> <span class="n">totalScore</span> <span class="o">=</span> <span class="n">blood</span> <span class="o">/</span> <span class="mi">100</span> <span class="o">+</span> <span class="n">hurt</span> <span class="o">+</span> <span class="n">pretect</span> <span class="o">+</span> <span class="n">gold</span> <span class="o">/</span> <span class="mi">10</span> <span class="o">+</span> <span class="n">tim</span> <span class="o">*</span> <span class="mi">100</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;你的冒险综合评分：&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">totalScore</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">Sleep</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span>
@@ -2756,9 +2756,9 @@
 </span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="p">}</span> <span class="k">else</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="c1">// 其他数字，触发随机小事件
-</span></span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;=========随机事件=========&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;=========随机事件=========&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="kt">int</span> <span class="n">randomEvent</span> <span class="o">=</span> <span class="n">rand</span><span class="p">()</span> <span class="o">%</span> <span class="mi">10</span><span class="p">;</span>  <span class="c1">// 增加随机事件种类
-</span></span></span><span class="line"><span class="cl">        <span class="k">switch</span><span class="p">(</span><span class="n">randomEvent</span><span class="p">)</span> <span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>        <span class="k">switch</span><span class="p">(</span><span class="n">randomEvent</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="k">case</span> <span class="mi">0</span><span class="o">:</span>
 </span></span><span class="line"><span class="cl">                <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;发现草药，恢复500血量！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">                <span class="n">blood</span> <span class="o">+=</span> <span class="mi">500</span><span class="p">;</span>
@@ -2814,7 +2814,7 @@
 </span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="c1">// 如果tim超过15，游戏结束
-</span></span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="p">(</span><span class="n">tim</span> <span class="o">&gt;</span> <span class="mi">15</span><span class="p">)</span> <span class="p">{</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">if</span> <span class="p">(</span><span class="n">tim</span> <span class="o">&gt;</span> <span class="mi">15</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;==========游戏结束==========&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;你已经经历了15次命运选择！&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="s">&#34;最终状态：&#34;</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>

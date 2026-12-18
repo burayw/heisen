@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en-us" dir="ltr">
+<html lang="zh-cn" dir="ltr">
     <head><meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="用C++写了个小游戏，在豆包和老爸的帮助下运行起来了，可以在线直接玩哦。。。">
 <title>猫猫惊魂小游戏</title>
 
-<link rel='canonical' href='https://www.heisenw.com/posts/maomaojinghun/'>
+<link rel='canonical' href='https://heisenw.com/posts/maomaojinghun/'>
 
 <link rel="stylesheet" href="/scss/style.min.b0e76e98cdd4f7082d1fc36f7af7e0843a81201db2197c03ca426751dc923735.css">
 <meta property='og:title' content="猫猫惊魂小游戏">
 <meta property='og:description' content="用C++写了个小游戏，在豆包和老爸的帮助下运行起来了，可以在线直接玩哦。。。">
-<meta property='og:url' content='https://www.heisenw.com/posts/maomaojinghun/'>
+<meta property='og:url' content='https://heisenw.com/posts/maomaojinghun/'>
 <meta property='og:site_name' content='王行川的抽象人生'>
 <meta property='og:type' content='article'><meta property='article:section' content='Posts' /><meta property='article:tag' content='小游戏' /><meta property='article:tag' content='C&#43;&#43;' /><meta property='article:published_time' content='2026-08-09T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2026-08-09T00:00:00&#43;00:00'/><meta property='og:image' content='https://img.heisenw.com/blog/img/04f09ddc-743f-4df6-adc2-4f5626b90fd5.webp' />
 <meta name="twitter:title" content="猫猫惊魂小游戏">
@@ -84,7 +84,7 @@
                     
                     
                         
-                        <img src="/img/avatar_hu_c502b48d0157f2a.png" width="300"
+                        <img src="/img/avatar_hu_6ce8567a4327ace8.png" width="300"
                             height="300" class="site-logo" loading="lazy" alt="Avatar">
                     
                 
@@ -1160,12 +1160,12 @@
 <pre tabindex="0" class="chroma"><code class="language-cpp" data-lang="cpp"><span class="line"><span class="cl"><span class="cp">#include&lt;bits/stdc++.h&gt;
 </span></span></span><span class="line"><span class="cl"><span class="cp">#include&lt;windows.h&gt;
 </span></span></span><span class="line"><span class="cl"><span class="cp">#include&lt;iomanip&gt;   </span><span class="c1">// 修复setw setfill缺失
-</span></span></span><span class="line"><span class="cl"><span class="cp">#include&lt;ctime&gt;     </span><span class="c1">// 修复time随机数
-</span></span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="k">namespace</span> <span class="n">std</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="cp">#include&lt;ctime&gt;     </span><span class="c1">// 修复time随机数
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="k">using</span> <span class="k">namespace</span> <span class="n">std</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 全局变量
-</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">endings</span><span class="p">[</span><span class="mi">21</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">0</span><span class="p">};</span>  <span class="c1">// 索引1-20
-</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">totalEndings</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="n">endings</span><span class="p">[</span><span class="mi">21</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span><span class="mi">0</span><span class="p">};</span>  <span class="c1">// 索引1-20
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="n">totalEndings</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">cycleCount</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">memoryFragments</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl"><span class="kt">bool</span> <span class="n">hasKnife</span> <span class="o">=</span> <span class="nb">false</span><span class="p">;</span>
@@ -1177,14 +1177,14 @@
 </span></span><span class="line"><span class="cl"><span class="kt">bool</span> <span class="n">inGame</span> <span class="o">=</span> <span class="nb">true</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 函数声明
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">showEnding</span><span class="p">(</span><span class="kt">int</span> <span class="n">num</span><span class="p">);</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">showEnding</span><span class="p">(</span><span class="kt">int</span> <span class="n">num</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">checkProgress</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">saveMemory</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">showMemoryFragments</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">resetGame</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 场景函数
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">mainGameScene</span><span class="p">();</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">mainGameScene</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">whiteDoorScene</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">windowScene</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">wallScratchesScene</span><span class="p">();</span>
@@ -1204,13 +1204,13 @@
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">catMeetingScene</span><span class="p">();</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// =========== 主函数 ===========
-</span></span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">int</span> <span class="nf">main</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">srand</span><span class="p">((</span><span class="kt">unsigned</span><span class="p">)</span><span class="n">time</span><span class="p">(</span><span class="nb">NULL</span><span class="p">));</span> <span class="c1">// 初始化随机数，每次游戏随机结果不同
-</span></span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;color 0F&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="c1">// 开场字符画
-</span></span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;███████╗██╗  ██╗███████╗███╗   ██╗&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;███████╗██╗  ██╗███████╗███╗   ██╗&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;██╔════╝██║  ██║██╔════╝████╗  ██║&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;███████╗███████║█████╗  ██╔██╗ ██║&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;╚════██║██╔══██║██╔══╝  ██║╚██╗██║&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1222,7 +1222,7 @@
 </span></span><span class="line"><span class="cl">    <span class="n">Sleep</span><span class="p">(</span><span class="mi">2000</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="c1">// 闪屏效果
-</span></span></span><span class="line"><span class="cl">    <span class="k">for</span><span class="p">(</span><span class="kt">int</span> <span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="mi">8</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">for</span><span class="p">(</span><span class="kt">int</span> <span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="mi">8</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
 </span></span><span class="line"><span class="cl">        <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;███    ███ █████  ██████  ███    ███ █████  ██       ██████  ██   ██ ██████  ██   ██ ██ ██████  ███████ ██████&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;████  ██████   ████    ███████  ███ ██   ████       ██   ██ ██   ████    ██ ██  ██  ████    ██ ██     ██   ██&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1247,7 +1247,7 @@
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="c1">// 游戏介绍
-</span></span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;╔═══════════════════════════════════════╗&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;╔═══════════════════════════════════════╗&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;║             游 戏 介 绍               ║&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;╚═══════════════════════════════════════╝&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;</span><span class="se">\n</span><span class="s">1. 这是一个无尽的循环游戏，每次死亡都会重新开始&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1269,7 +1269,7 @@
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;pause&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">    <span class="c1">// 游戏主循环
-</span></span></span><span class="line"><span class="cl">    <span class="k">while</span><span class="p">(</span><span class="n">inGame</span><span class="p">){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span>    <span class="k">while</span><span class="p">(</span><span class="n">inGame</span><span class="p">){</span>
 </span></span><span class="line"><span class="cl">        <span class="n">cycleCount</span><span class="o">++</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">        <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">
@@ -1314,7 +1314,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// =========== 主房间场景 ===========
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">mainGameScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">mainGameScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="k">while</span><span class="p">(</span><span class="nb">true</span><span class="p">){</span>
 </span></span><span class="line"><span class="cl">        <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
@@ -1356,7 +1356,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 白门密码场景
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">whiteDoorScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">whiteDoorScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">password</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="k">if</span><span class="p">(</span><span class="n">cycleCount</span> <span class="o">==</span> <span class="mi">1</span><span class="p">){</span>
@@ -1402,7 +1402,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 窗户场景
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">windowScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">windowScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="k">if</span><span class="p">(</span><span class="o">!</span><span class="n">metCat</span><span class="p">){</span>
@@ -1456,7 +1456,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 墙上划痕
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">wallScratchesScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">wallScratchesScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;墙上的划痕记录了以前的循环：&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1482,7 +1482,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 血迹场景
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">bloodStainScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">bloodStainScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;地上有一滩暗红色的血迹。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1511,7 +1511,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 回忆死亡
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">recallDeathScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">recallDeathScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;你集中精神，回忆上次的死亡...&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">Sleep</span><span class="p">(</span><span class="mi">2000</span><span class="p">);</span>
@@ -1529,7 +1529,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 走廊
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">corridor1Scene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">corridor1Scene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;你进入了一条长长的走廊。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1558,7 +1558,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 红门猫谜题
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">redDoorScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">redDoorScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;红色门上有一个猫的浮雕。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1600,7 +1600,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 镜子房间
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">mirrorRoomScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">mirrorRoomScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;房间里全是镜子。无数个你看着无数个你...&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1654,7 +1654,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 镜中真相
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">mirrorTruthScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">mirrorTruthScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;镜中的你走出了镜子...&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1690,7 +1690,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 蓝门书房
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">blueDoorScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">blueDoorScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;蓝色门后面是一个书房。书架上摆满了书。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1719,7 +1719,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 黑门
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">blackDoorScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">blackDoorScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;黑色门是锁着的。门上有一个手印。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;刻字：只有经历过7种死亡的人才能打开此门&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1735,7 +1735,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 隐藏钟表房
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">hiddenDoorScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">hiddenDoorScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;你发现了一扇隐藏的门！门后是钟表房，所有钟表秒针倒走。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1763,7 +1763,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 真相房间
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">truthRoomScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">truthRoomScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;房间只有一把椅子，上面坐着第一次循环的你。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1794,7 +1794,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 最终房间水晶球
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">finalRoomScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">finalRoomScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;最终房间，中央水晶球。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1818,7 +1818,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 开发者房间
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">developerRoomScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">developerRoomScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;══════════════════════════════</span><span class="se">\n</span><span class="s">        开 发 者 房 间         </span><span class="se">\n</span><span class="s">══════════════════════════════&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1844,7 +1844,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 和猫对话
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">catDialogueScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">catDialogueScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;猫：我们又见面了&#34;</span><span class="o">&lt;&lt;</span><span class="n">playerName</span><span class="o">&lt;&lt;</span><span class="s">&#34;，第&#34;</span><span class="o">&lt;&lt;</span><span class="n">cycleCount</span><span class="o">&lt;&lt;</span><span class="s">&#34;次对话。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1875,7 +1875,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 初次遇见黑猫
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">catMeetingScene</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">catMeetingScene</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">choice</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;黑猫跳到你面前，绿色漩涡般的眼睛。&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
@@ -1898,7 +1898,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 结局展示
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">showEnding</span><span class="p">(</span><span class="kt">int</span> <span class="n">num</span><span class="p">){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">showEnding</span><span class="p">(</span><span class="kt">int</span> <span class="n">num</span><span class="p">){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="k">if</span><span class="p">(</span><span class="n">endings</span><span class="p">[</span><span class="n">num</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">){</span>
 </span></span><span class="line"><span class="cl">        <span class="n">endings</span><span class="p">[</span><span class="n">num</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span><span class="p">;</span>
@@ -1946,7 +1946,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 结局收集进度
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">checkProgress</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">checkProgress</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">system</span><span class="p">(</span><span class="s">&#34;cls&#34;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="s">&#34;══════════════════════════════</span><span class="se">\n</span><span class="s">        结 局 收 集          </span><span class="se">\n</span><span class="s">══════════════════════════════&#34;</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="k">for</span><span class="p">(</span><span class="kt">int</span> <span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;=</span><span class="mi">20</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
@@ -1963,7 +1963,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 重置游戏
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">resetGame</span><span class="p">(){</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">resetGame</span><span class="p">(){</span>
 </span></span><span class="line"><span class="cl">    <span class="n">cycleCount</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">memoryFragments</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 </span></span><span class="line"><span class="cl">    <span class="n">deathCount</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
@@ -1976,7 +1976,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1">// 补充缺失声明函数（空实现，消除未定义报错）
-</span></span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">saveMemory</span><span class="p">(){}</span>
+</span></span></span><span class="line"><span class="cl"><span class="c1"></span><span class="kt">void</span> <span class="nf">saveMemory</span><span class="p">(){}</span>
 </span></span><span class="line"><span class="cl"><span class="kt">void</span> <span class="nf">showMemoryFragments</span><span class="p">(){}</span>
 </span></span></code></pre></td></tr></table>
 </div>
