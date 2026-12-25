@@ -7,7 +7,20 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
         <copyright>Heisen</copyright>
-        <lastBuildDate>Sun, 09 Aug 2026 20:06:13 +0800</lastBuildDate><atom:link href="https://heisenw.com/categories/%E7%8C%BF%E8%AE%B0/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Fri, 25 Dec 2026 21:37:11 +0800</lastBuildDate><atom:link href="https://heisenw.com/categories/%E7%8C%BF%E8%AE%B0/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>关于queue循环题目的标准题目模板和function列举</title>
+        <link>https://heisenw.com/posts/queue-cycle/</link>
+        <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://heisenw.com/posts/queue-cycle/</guid>
+        <description>&lt;img src="https://img.heisenw.com/blog/img/d334471d-dbc0-41f0-9050-cd1ef01d1611.webp" alt="Featured image of post 关于queue循环题目的标准题目模板和function列举" /&gt;
+题目描述：原题位置：周末舞会 - StCoder
+时间限制：C/C++ 1000MS，其他语言 2000MS
+内存限制：C/C++ 256MB，其他语言 512MB
+题目描述 假设在周末舞会上，男士们和女士们进入舞厅时，各自排成一队。跳舞开始时，依次从男队和女队的队头上各出一人配成舞伴。规定每个舞曲能有一对跳舞者。若两队初始人数不相同，则较长的那一队中未配对者等待下一轮舞曲。
+现要求写一个程序， …</description>
+        </item>
+        <item>
         <title>猫猫惊魂小游戏</title>
         <link>https://heisenw.com/posts/maomaojinghun/</link>
         <pubDate>Sun, 09 Aug 2026 00:00:00 +0000</pubDate>
